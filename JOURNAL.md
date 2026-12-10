@@ -1,4 +1,4 @@
- ---
+  ---
 title: "1-O"
 github: "https://github.com/rosan-24/1-0"
 description: "A binary watch using IC"
@@ -20,7 +20,7 @@ Thank you for reading.....<3<3<3....>-<
 # December 11, 2026: PCB un routed
 <!-- fabricate:entry 5784 -->
 
-So basically, I have completed adding the labels to the schematic diagram and defined the Edge.Cuts for the PCB. I also positioned all the components in their intended locations on the board. After that, I routed the main power and signal traces, making sure to minimize crossovers and maintain a clean layout. I then added the mounting holes and double-checked the trace widths to ensure they could handle the expected current. Finally, I ran a Design Rule Check (DRC) to identify and fix any errors before moving on to the next stage of fabrication...
+So basically, I have completed adding the labels to the schematic diagram and defined the Edge.Cuts for the PCB. I also positioned all the components in their intended locations on the board. I arranged the components according to their planned positions, keeping the layout clean and organized. I then added the mounting holes and checked the component placement to ensure everything was properly aligned. However, I haven't connected any wires or routed any traces yet, as that will be done in the next stage of the PCB design process.
 
 Thank You...<3<3<3..>-<
 
