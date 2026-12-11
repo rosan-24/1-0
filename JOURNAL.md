@@ -1,9 +1,9 @@
-  ---
+   ---
 title: "1-O"
 github: "https://github.com/rosan-24/1-0"
 description: "A binary watch using IC"
 created_at: "2026-11-23"
-total_time: "3h 18m"
+total_time: "6h 12m"
 ---
 
 # December 10, 2026: schematic diagram
@@ -28,3 +28,15 @@ Thank You...<3<3<3..>-<
 ![](https://fabricate.hackclub-assets.com/0e057e10655d447a3b52aa6c392008086e6bd971035a3d1abab77152bdaf40cd/image-png/Screenshot%202026-12-11%20001946.png)
 
 **Total time spent: 2h 12m**
+
+# December 11, 2026 (entry 2): Done with connection
+<!-- fabricate:entry 5927 -->
+
+So basically, what I have done is connecting the components on the schematic, making sure all the wires go to the right pins and that power and ground are hooked up properly. I also gave everything a quick check to make sure there aren’t any shorts and that the signals flow the way they should.
+ Thank you...<3<3<3...>-<
+
+![](https://fabricate.hackclub-assets.com/b7234cf40df6e75829c19d7546e44eeec480fcc9a8fb997d98a4a2040f82a753/image-png/Screenshot%202026-12-11%20220735.png)
+![](https://fabricate.hackclub-assets.com/cd193189bc546e3ce849a5116a2de99b02814fb6010c262bc42f7eb31132bc30/image-png/Screenshot%202026-12-11%20220749.png)
+![](https://fabricate.hackclub-assets.com/d66c8646efb9bbc7bea28e02ca56fee1e2d0c64ec5449a5bd7e3d3a43a646268/image-png/Screenshot%202026-12-11%20220926.png)
+
+**Total time spent: 2h 54m**
